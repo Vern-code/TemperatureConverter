@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+// Added by Usman to practice Git workflow on second project
+
 int main(void) {
     double celsius, fahrenheit;
 
